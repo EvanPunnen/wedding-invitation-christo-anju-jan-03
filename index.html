@@ -321,6 +321,7 @@
     text-transform: uppercase;
     color: var(--gold);
     margin-bottom: 10px;
+    transition: opacity 0.3s ease, transform 0.3s ease;
   }
   .env-couple-heading {
     font-family: var(--font-serif);
@@ -329,6 +330,12 @@
     color: var(--emerald);
     margin-bottom: 24px;
     text-align: center;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  .box-stage.opening .box-eyebrow,
+  .box-stage.opening .env-couple-heading {
+    opacity: 0;
+    transform: translate3d(0, -10px, 0);
   }
 
   .kerala-box-perspective {
@@ -379,15 +386,15 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     text-align: center;
-    padding: 12px;
+    padding: 20px 12px 12px;
     z-index: 2;
-    transform: translate3d(0, 4px, 0);
-    transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
+    transform: translate3d(0, 6px, 0);
+    transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.18s;
   }
   .box-stage.opening .env-inner-card {
-    transform: translate3d(0, -68px, 0);
+    transform: translate3d(0, -96px, 0);
   }
   .interior-names {
     font-family: var(--font-serif);
