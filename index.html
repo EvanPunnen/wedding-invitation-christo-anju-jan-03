@@ -652,12 +652,12 @@
   /* 8-Point Kerala Star + Gold Cross Medallion */
   .star-medallion {
     position: relative;
-    width: 68px;
-    height: 68px;
+    width: 56px;
+    height: 56px;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 10px;
+    margin-bottom: 6px;
   }
   .star-spin {
     position: absolute;
@@ -673,47 +673,47 @@
   .scripture-quote {
     font-family: var(--font-serif);
     font-style: italic;
-    font-size: 14px;
-    line-height: 1.35;
+    font-size: 13.5px;
+    line-height: 1.3;
     color: var(--ink);
     max-width: 270px;
-    margin-bottom: 3px;
+    margin-bottom: 2px;
   }
   .scripture-ref {
     font-family: var(--font-sans);
-    font-size: 9.5px;
+    font-size: 9px;
     font-weight: 700;
     letter-spacing: 0.22em;
     color: var(--gold);
-    margin-bottom: 12px;
+    margin-bottom: 8px;
   }
 
   .hero-families {
     font-family: var(--font-sans);
-    font-size: 10.5px;
+    font-size: 10px;
     font-weight: 700;
     letter-spacing: 0.2em;
     text-transform: uppercase;
     color: var(--emerald);
-    margin-bottom: 4px;
+    margin-bottom: 3px;
   }
   .hero-cordially {
     font-family: var(--font-sans);
-    font-size: 10px;
-    letter-spacing: 0.16em;
+    font-size: 9.5px;
+    letter-spacing: 0.15em;
     text-transform: uppercase;
     color: var(--ink-soft);
-    margin-bottom: 10px;
+    margin-bottom: 6px;
   }
 
   .typed-name {
     font-family: var(--font-serif);
-    font-size: clamp(36px, 9.8vw, 46px);
+    font-size: clamp(32px, 8.8vw, 42px);
     font-weight: 600;
-    line-height: 1.08;
+    line-height: 1.06;
     color: var(--gold);
     text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
-    min-height: 46px;
+    min-height: 40px;
   }
   .typed-char {
     display: inline-block;
@@ -750,23 +750,45 @@
   }
 
   .hero-date-pill {
-    margin-top: 12px;
-    padding: 7px 16px;
+    margin-top: 8px;
+    padding: 6px 14px;
     border-radius: 999px;
     border: 1px solid rgba(184, 137, 47, 0.5);
-    background: rgba(255, 253, 247, 0.82);
+    background: rgba(255, 253, 247, 0.86);
     font-family: var(--font-sans);
-    font-size: 11px;
+    font-size: 10.5px;
     font-weight: 700;
-    letter-spacing: 0.16em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--emerald);
   }
-  .hero-subline {
+  .hero-venues-block {
     margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-width: 280px;
+  }
+  .hero-venue-label {
+    font-family: var(--font-sans);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .hero-venue-name {
+    font-family: var(--font-serif);
+    font-size: 15.5px;
+    font-weight: 600;
+    line-height: 1.22;
+    color: var(--emerald-deep);
+  }
+  .hero-subline {
+    margin-top: 6px;
     font-family: var(--font-serif);
     font-style: italic;
-    font-size: 16px;
+    font-size: 14.5px;
     color: var(--ink-soft);
   }
 
@@ -1693,7 +1715,6 @@
           </div>
         </div>
       </div>
-      <div class="tap-prompt">Tap Seal to Open</div>
     </div>
   </div>
 
@@ -1745,6 +1766,16 @@
           <h1 class="typed-name" id="groomName" aria-label="Christo Raju"></h1>
 
           <div class="hero-date-pill">Sunday · 3 January 2027 · 11:30 AM</div>
+          <div class="hero-venues-block">
+            <div>
+              <div class="hero-venue-label">Wedding at</div>
+              <div class="hero-venue-name">St. John’s Orthodox Church, Vadakkekara, Meenadam</div>
+            </div>
+            <div>
+              <div class="hero-venue-label">Reception at</div>
+              <div class="hero-venue-name">St. John’s Jacobite Syrian Church Parish Hall, Meenadam</div>
+            </div>
+          </div>
           <p class="hero-subline">Two hearts… One journey…</p>
         </div>
       </div>
@@ -1787,14 +1818,10 @@
         </div>
         <div class="scroll-bottom-rod"></div>
 
-        <div class="tassel-handle" id="tasselHandle" role="button" tabindex="0" aria-label="Pull or tap the emerald tassel to reveal the wedding date">
+        <div class="tassel-handle" id="tasselHandle" role="button" tabindex="0" aria-label="Emerald tassel to reveal the wedding date">
           <div class="tassel-cord"></div>
           <div class="tassel-bead"></div>
           <div class="tassel-silk"></div>
-          <div class="pull-hint">
-            <span class="pull-hint-finger">👇</span>
-            <span>Pull or tap tassel to reveal</span>
-          </div>
         </div>
       </div>
 
@@ -1828,7 +1855,6 @@
         <div class="dots-row" id="festDots"></div>
         <button class="nav-circle" id="festNext" type="button" aria-label="Next ceremony">&#8250;</button>
       </div>
-      <div class="swipe-hint-pill">&larr; Swipe or tap cards &rarr;</div>
     </section>
 
     <!-- 5. OUR STORY — SWIPEABLE 3D ARCH PHOTO CAROUSEL -->
@@ -1846,7 +1872,6 @@
         <div class="dots-row" id="storyDots"></div>
         <button class="nav-circle" id="storyNext" type="button" aria-label="Next photo">&#8250;</button>
       </div>
-      <div class="swipe-hint-pill">&larr; Swipe photos &rarr;</div>
     </section>
 
     <!-- 6. GRAND RECEPTION — DEEP EMERALD CARD -->
@@ -2706,7 +2731,6 @@
       opened = true;
       box3d.style.transform = '';
       boxStage.classList.add('opening');
-      spawnPetals(24);
 
       setTimeout(() => {
         openingOverlay.classList.add('zoom-out');
@@ -2763,8 +2787,6 @@
         document.getElementById('saveDateSection').scrollIntoView({ behavior: 'smooth' });
       }
     });
-    document.querySelector('.star-medallion').addEventListener('click', () => spawnPetals(14));
-    document.querySelector('.closing-section').addEventListener('click', () => spawnPetals(14));
 
     // Scroll Cue Button
     document.getElementById('scrollCue').addEventListener('click', () => {
@@ -2808,7 +2830,6 @@
       scrollPaperWrap.style.height = '';
       scrollMechanism.classList.add('unrolled');
       triggerGoldDustBurst();
-      spawnPetals(10);
     }
 
     tasselHandle.addEventListener('pointerdown', e => {
