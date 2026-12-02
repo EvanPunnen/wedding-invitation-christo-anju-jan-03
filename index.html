@@ -475,7 +475,6 @@
       inset 0 0 0 7px var(--gold),
       0 10px 24px rgba(6, 61, 49, 0.28);
     overflow: hidden;
-    backface-visibility: hidden;
     transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease 0.55s;
   }
   .box-door.left {
@@ -491,12 +490,12 @@
     transform-origin: right center;
   }
   .box-stage.opening .box-door.left {
-    transform: rotateY(-122deg);
-    opacity: 0.35;
+    transform: rotateY(-112deg);
+    opacity: 0.9;
   }
   .box-stage.opening .box-door.right {
-    transform: rotateY(122deg);
-    opacity: 0.35;
+    transform: rotateY(112deg);
+    opacity: 0.9;
   }
 
   .lid-jaali-pattern {
@@ -555,6 +554,7 @@
     50% { transform: scale(1.04); opacity: 1; }
   }
   .box-stage.opening .tap-prompt {
+    animation: none;
     opacity: 0;
     transition: opacity 0.25s ease;
   }
