@@ -10,7 +10,7 @@
 <title>Anju P. S. &amp; Christo Raju — Kerala Wedding Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
 <style>
   :root {
     --ivory: #fbf7ee;
@@ -26,6 +26,7 @@
     --ink: #27322d;
     --ink-soft: #59635e;
     --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --font-script: 'Great Vibes', 'Snell Roundhand', 'Brush Script MT', 'Segoe Script', cursive;
     --font-sans: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   }
 
@@ -707,23 +708,22 @@
   }
 
   .typed-name {
-    font-family: var(--font-serif);
-    font-size: clamp(32px, 8.8vw, 42px);
-    font-weight: 600;
-    line-height: 1.06;
-    color: var(--gold);
+    font-family: var(--font-script);
+    font-size: clamp(42px, 11.2vw, 54px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+    color: #a97b24;
     text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
-    min-height: 40px;
+    min-height: 52px;
   }
   .typed-char {
-    display: inline-block;
+    display: inline;
     opacity: 0;
-    transform: translate3d(0, 8px, 0) scale(0.94);
-    transition: opacity 0.36s ease, transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: opacity 0.42s ease;
   }
   .typed-char.shown {
     opacity: 1;
-    transform: translate3d(0, 0, 0) scale(1);
   }
 
   .rings-divider {
