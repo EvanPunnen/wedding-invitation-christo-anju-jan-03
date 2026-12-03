@@ -1105,7 +1105,7 @@
   .arch-carousel-stage {
     position: relative;
     width: 100%;
-    height: 438px;
+    height: 392px;
     perspective: 1100px;
     touch-action: pan-y;
     user-select: none;
@@ -1117,7 +1117,7 @@
     top: 12px;
     left: 50%;
     width: 268px;
-    height: 410px;
+    height: 364px;
     margin-left: -134px;
     border-radius: 134px 134px 20px 20px;
     background: linear-gradient(175deg, #fffdf8 0%, #f5ecda 100%);
@@ -1192,8 +1192,10 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 14px;
     width: 100%;
+    padding-bottom: 10px;
   }
 
   .card-event-name {
@@ -2034,9 +2036,7 @@
       sub: 'Sadhya & Celebration',
       day: 'Sunday, 3 Jan 2027',
       time: 'Following the Ceremony',
-      venue: 'St. John’s Jacobite Syrian Church Parish Hall, Meenadam',
-      dress: 'Wedding Elegance · Emerald',
-      swatch: '#0b5d4b'
+      venue: 'St. John’s Jacobite Syrian Church Parish Hall, Meenadam'
     },
     {
       key: 'matrimony',
@@ -2044,9 +2044,7 @@
       sub: 'Minnukettu & Wedding Service',
       day: 'Sunday, 3 Jan 2027',
       time: '11:30 AM',
-      venue: 'St. John’s Orthodox Church, Vadakkekara, Meenadam',
-      dress: 'Traditional Kerala · Gold & Emerald',
-      swatch: '#b8892f'
+      venue: 'St. John’s Orthodox Church, Vadakkekara, Meenadam'
     },
     {
       key: 'engagement',
@@ -2054,9 +2052,7 @@
       sub: 'Betrothal & Ring Blessing',
       day: 'Wednesday, 30 Dec 2026',
       time: '6:00 PM',
-      venue: 'St. Mary’s Malankara Catholic Church Parish Hall, Onakoor, Piravom',
-      dress: 'Festive Pastel · Dusty Rose',
-      swatch: '#d8a7a0'
+      venue: 'St. Mary’s Malankara Catholic Church Parish Hall, Onakoor, Piravom'
     },
     {
       key: 'madhuramveppu',
@@ -2064,9 +2060,7 @@
       sub: 'Traditional Sweet Blessing',
       day: 'Eve of the Wedding',
       time: 'Family Gathering',
-      venue: 'Traditional Kerala Residence Blessing',
-      dress: 'Kerala Kasavu · Ivory & Gold',
-      swatch: '#f3dfb1'
+      venue: 'Traditional Kerala Residence Blessing'
     }
   ];
 
@@ -2667,10 +2661,6 @@
             <div class="card-time">${ev.time}</div>
             <div class="card-venue">${ev.venue}</div>
             ${mapKey ? `<div class="card-venue-tap" data-map="${mapKey}">View on Map &rarr;</div>` : ''}
-          </div>
-          <div class="dress-row">
-            <span class="color-swatch" style="background:${ev.swatch}"></span>
-            <span>${ev.dress}</span>
           </div>
         </div>
       `;
